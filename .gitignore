@@ -414,3 +414,5 @@ out/
 
 .DS_Store
 .gitattributes
+# Claude Code local settings
+.claude/
