@@ -12,6 +12,24 @@
 
 <br/>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Kinover/kinover_frontend/main/docs/screenshots/banner.png" width="640" alt="Kinover" />
+</p>
+
+## 화면 미리보기
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/Kinover/kinover_frontend/main/docs/screenshots/01-home.png" width="160" alt="홈" /><br/><sub>홈</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Kinover/kinover_frontend/main/docs/screenshots/02-emotion.png" width="160" alt="기분 공유" /><br/><sub>기분 공유</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Kinover/kinover_frontend/main/docs/screenshots/03-calendar.png" width="160" alt="가족 일정" /><br/><sub>가족 일정</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Kinover/kinover_frontend/main/docs/screenshots/04-memory.png" width="160" alt="추억" /><br/><sub>추억</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/Kinover/kinover_frontend/main/docs/screenshots/05-ai-kino.png" width="160" alt="AI 키노" /><br/><sub>AI 키노</sub></td>
+  </tr>
+</table>
+
+<br/>
+
 ## 주요 기술 스택
 
 - **Java 17**
