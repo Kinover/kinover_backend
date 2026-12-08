@@ -3,6 +3,10 @@
   Kinover 백엔드
 </h1>
 
+> [!NOTE]
+> **서비스 종료 · 기록 보관용 저장소**  
+> Kinover는 현재 서비스가 종료되어 운영 서버와 API 문서(Swagger)에 더 이상 접속할 수 없습니다. 이 저장소는 개발 기록 보관을 위해 공개 상태로 유지합니다.
+
 **Kinover**는 가족만을 위한 비공개 SNS 서비스입니다.  
 이 저장소는 Kinover 앱의 백엔드 서버 코드이며, Spring Boot 기반으로 구축되었습니다.
 
@@ -42,7 +46,7 @@
 - 추억(Memory) 및 댓글 관리
 - 챌린지/추천 챌린지 관리
 - OpenAI 기반 AI 대화 API 연동
-- Swagger UI API 문서 제공 (`/swagger-ui/index.html`)
+- Swagger UI API 문서 제공 (`/swagger-ui/index.html`, 서비스 종료로 현재 비공개)
 
 <br/>
 
@@ -61,3 +65,10 @@
 ./gradlew clean build
 nohup java -Duser.timezone=Asia/Seoul -jar build/libs/kinover_backend-0.0.1-SNAPSHOT.jar > nohup.out 2>&1 &
 ```
+
+<br/>
+
+## 관련 저장소
+
+- 프론트엔드: [Kinover/kinover_frontend](https://github.com/Kinover/kinover_frontend)
+- 아키텍처 문서: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md)
